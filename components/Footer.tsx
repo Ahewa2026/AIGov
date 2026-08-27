@@ -7,6 +7,9 @@ export default function Footer() {
           <a href="#capabilities" className="hover:text-ink">
             Capabilities
           </a>
+          <a href="#guardrails" className="hover:text-ink">
+            10 guardrails
+          </a>
           <a href="#how-it-works" className="hover:text-ink">
             How it works
           </a>

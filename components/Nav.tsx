@@ -1,5 +1,6 @@
 const links = [
   { href: "#capabilities", label: "Capabilities" },
+  { href: "#guardrails", label: "10 guardrails" },
   { href: "#how-it-works", label: "How it works" },
   { href: "#trust", label: "Trust & security" },
   { href: "#cta", label: "Get a demo" },
@@ -16,7 +17,7 @@ export default function Nav() {
           Sentinel AI
         </a>
         <nav className="hidden items-center gap-8 text-sm text-ink/70 md:flex">
-          {links.slice(0, 3).map((l) => (
+          {links.slice(0, 4).map((l) => (
             <a key={l.href} href={l.href} className="hover:text-ink">
               {l.label}
             </a>

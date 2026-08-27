@@ -1,6 +1,7 @@
 import Nav from "@/components/Nav";
 import Hero from "@/components/Hero";
 import FeatureSection from "@/components/FeatureSection";
+import Guardrails from "@/components/Guardrails";
 import HowItWorks from "@/components/HowItWorks";
 import Trust from "@/components/Trust";
 import CTA from "@/components/CTA";
@@ -12,6 +13,7 @@ export default function Home() {
       <Nav />
       <Hero />
       <FeatureSection />
+      <Guardrails />
       <HowItWorks />
       <Trust />
       <CTA />

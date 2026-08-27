@@ -47,13 +47,17 @@ npm run lint    # eslint
 ## Structure
 
 - `app/` — App Router entry (`layout.tsx`, `page.tsx`, `globals.css`)
-- `components/` — page sections (`Hero`, `FeatureSection`, `HowItWorks`,
-  `Trust`, `CTA`, `Nav`, `Footer`) and a small dependency-free `Icon`
-  component
+- `components/` — page sections (`Hero`, `FeatureSection`, `Guardrails`,
+  `HowItWorks`, `Trust`, `CTA`, `Nav`, `Footer`) and a small dependency-free
+  `Icon` component
 - `lib/features.ts` — the nine governance capability categories rendered by
   `FeatureSection`, each with a short list of concrete features. This is the
   single source of truth for what the page claims the product does — update
   it there rather than in the component.
+- `lib/guardrails.ts` — the ten AI guardrails rendered by `Guardrails`
+  (`#guardrails`), each with a summary and key points. Single source of
+  truth for the guardrails content — update it there rather than in the
+  component.
 
 ## Feature categories covered
 
